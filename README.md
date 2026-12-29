@@ -1,0 +1,2 @@
+# dotnet11-worker-dapr-conversation-otel-grafana_ai-tests
+Exemplo de Console Application criado com o .NET 11 para testar IAs Generativas utilizando o building block de Conversation do projeto Dapr. Inclui exemplos em YAML com Microsoft Foundry e Anthropic, monitoramento com OpenTelemetry + stack Grafana, além de um arquivo do Docker Compose para criação de ambiente de testes e um Dockerfile da aplicação.
