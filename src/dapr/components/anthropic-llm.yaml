@@ -1,0 +1,12 @@
+apiVersion: dapr.io/v1alpha1
+kind: Component
+metadata:
+  name: anthropic-llm
+spec:
+  type: conversation.anthropic
+  version: v1
+  metadata:
+  - name: key
+    value: "ANTHROPIC_KEY"
+  - name: model
+    value: claude-haiku-4-5
